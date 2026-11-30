@@ -5,6 +5,14 @@
 ATScope 的发布包。ATScope 用来查看 Apple ATS（Accessory Test System）抓包，
 也可以通过 USB 从 iPhone 实时抓取蓝牙和 Wi-Fi 流量。
 
+[![ATScope 消息列表](docs/screenshots/mac-list.png)](docs/screenshots/mac-list.png)
+
+## 网页版直接用
+
+不用安装：打开 <https://yangpeng-dev.github.io/atscope-web/>，把 `.ats` 文件拖进页面就能看。
+文件只在浏览器本地解析（WebAssembly），不会上传。网页版和桌面端用同一套渲染代码，
+看到的内容是一致的。
+
 | 平台 | 安装包 |
 |---|---|
 | macOS | `atscope-<版本>-macos-<arch>.dmg`（安装用）、`atscope-<版本>-macos-<arch>.zip`（程序内更新用） |
