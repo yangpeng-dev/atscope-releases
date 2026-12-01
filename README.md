@@ -1,5 +1,9 @@
 # ATScope releases
 
+![Release](https://img.shields.io/github/v/release/yangpeng-dev/atscope-releases)
+![Downloads total](https://img.shields.io/github/downloads/yangpeng-dev/atscope-releases/total)
+![Downloads latest](https://img.shields.io/github/downloads/yangpeng-dev/atscope-releases/latest/total)
+
 English | [中文](README.zh-CN.md)
 
 Release packages of ATScope, a viewer for Apple ATS (Accessory Test System) captures that can also capture Bluetooth and Wi-Fi traffic live from an iPhone over USB.

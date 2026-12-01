@@ -1,5 +1,9 @@
 # ATScope releases
 
+![Release](https://img.shields.io/github/v/release/yangpeng-dev/atscope-releases)
+![Downloads total](https://img.shields.io/github/downloads/yangpeng-dev/atscope-releases/total)
+![Downloads latest](https://img.shields.io/github/downloads/yangpeng-dev/atscope-releases/latest/total)
+
 [English](README.md) | 中文
 
 ATScope 的发布包。ATScope 用来查看 Apple ATS（Accessory Test System）抓包，
